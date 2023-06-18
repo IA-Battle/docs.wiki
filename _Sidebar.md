@@ -5,7 +5,7 @@
 ### Casos de Uso
 
 - [Jogador](https://github.com/IA-Battle/docs/wiki/Jogador)
-- [Monstros]()
+- [Monstros](https://github.com/IA-Battle/docs/wiki/Monstros)
 - [Efeitos Básicos]()
 - [Cartas]()
 - [Combate]()
