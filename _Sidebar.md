@@ -1,6 +1,6 @@
-## Página Inicial
+# AI Battle 23
 
-- [Início](https://github.com/IA-Battle/docs/wiki)
+## [Página Inicial](https://github.com/IA-Battle/docs/wiki)
 
 ## Casos de Uso
 
