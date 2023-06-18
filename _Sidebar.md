@@ -4,7 +4,7 @@ Principais tópicos do projeto.
 
 ## Página Inicial
 
-[Clique aqui!](https://github.com/IA-Battle/docs/wiki)
+Para voltar ao início, [clique aqui!](https://github.com/IA-Battle/docs/wiki)
 
 ## Casos de Uso
 
