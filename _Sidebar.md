@@ -18,8 +18,10 @@ Principal documentação do projeto.
 ### Cartas & Habilidades
 
 - [Efeitos Básicos]()
-- [Cartas]()
+- [Cartas \(Jogador\)]()
+- [Habilidades \(Monstros\)]()
 
 ### Mecânicas
 
 - [Combate]()
+- [Mapa de Batalha]()
