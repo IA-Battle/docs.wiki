@@ -23,5 +23,5 @@ Principal documentação do projeto.
 
 ### Mecânicas
 
-- [Mapa]()
+- [Mapa e Navegação]()
 - [Combate]()
