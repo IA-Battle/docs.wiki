@@ -1,4 +1,6 @@
-### [Início](https://github.com/IA-Battle/docs/wiki)
+### Página Inicial
+
+- [Início](https://github.com/IA-Battle/docs/wiki)
 
 ### Casos de Uso
 
