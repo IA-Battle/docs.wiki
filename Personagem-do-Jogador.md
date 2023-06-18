@@ -1,4 +1,4 @@
-Este caso de uso é referente à entidade conhecida como **Personagem do Jogador**, ou simplesmente _**PJ**_, em nosso projeto de jogo de cartas.
+Este caso de uso é referente à entidade conhecida como **Personagem do Jogador**, ou simplesmente **PJ**, em nosso projeto de jogo de cartas.
 
 ## Descrição
 
