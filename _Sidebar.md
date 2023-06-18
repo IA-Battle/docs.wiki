@@ -1,5 +1,7 @@
 # AI Battle 23
 
+Principais tópicos do projeto...
+
 ## Página Inicial
 
 [Clique aqui!](https://github.com/IA-Battle/docs/wiki)
