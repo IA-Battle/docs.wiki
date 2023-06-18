@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Sample text.
