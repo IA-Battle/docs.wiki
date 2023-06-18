@@ -12,6 +12,6 @@ Este é um jogo de cartas em 2D, inspirado por vários jogos do mesmo gênero. S
 
 TBA.
 
-## Requirimentos
+## Requerimentos
 
 TBA.
