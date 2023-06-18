@@ -8,6 +8,12 @@
 
 - [Jogador](https://github.com/IA-Battle/docs/wiki/Jogador)
 - [Monstros](https://github.com/IA-Battle/docs/wiki/Monstros)
+
+### Cartas & Habilidades
+
 - [Efeitos Básicos]()
 - [Cartas]()
+
+### Mecânicas
+
 - [Combate]()
