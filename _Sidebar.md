@@ -15,11 +15,11 @@ Principal documentação do projeto.
 - [Jogador](https://github.com/IA-Battle/docs/wiki/Jogador)
 - [Monstros](https://github.com/IA-Battle/docs/wiki/Monstros)
 
-### Cartas & Habilidades
+### Habilidades
 
 - [Efeitos Básicos]()
 - [Cartas \(Jogador\)]()
-- [Habilidades \(Monstros\)]()
+- [Poderes \(Monstros\)]()
 
 ### Mecânicas
 
