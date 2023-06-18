@@ -1,10 +1,10 @@
-### Página Inicial
+## Página Inicial
 
 - [Início](https://github.com/IA-Battle/docs/wiki)
 
-### Casos de Uso
+## Casos de Uso
 
-#### Entidades
+### Entidades
 
 - [Jogador](https://github.com/IA-Battle/docs/wiki/Jogador)
 - [Monstros](https://github.com/IA-Battle/docs/wiki/Monstros)
